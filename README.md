@@ -13,7 +13,7 @@ L’exercice porte sur la refonte d’une interface existante, la mise en place 
 - Accueil avec présentation du cabinet et accès aux différentes rubriques.
 - Menu de navigation adapté aux petits écrans et refermable avec la touche Échap.
 - Galerie avec filtres par catégorie et visionneuse pour parcourir les photos.
-- Fiches des diplômes et formations consultables dans une fenêtre modale.
+- Fiches des diplômes et formations consultables dans une fenêtre modale, avec aperçu flouté des documents.
 - Ressources pour les parents avec liens vers des documents externes.
 - Page Contact avec raccourcis téléphone et e-mail, carte OpenStreetMap et lien d’itinéraire.
 
@@ -98,4 +98,4 @@ Le formulaire de rendez-vous est une maquette. Il n’est relié à aucun servic
 - Carte : [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright).
 - Les photos, illustrations, logos et documents tiers restent la propriété de leurs ayants droit. Le dépôt ne fournit pas de licence de réutilisation pour ces médias.
 
-La version publique présente les formations sous forme de fiches. Les scans de diplômes et les photos de patients reconnaissables sont réservés au projet d’origine.
+La version publique présente les formations sous forme de fiches accompagnées de scans floutés.

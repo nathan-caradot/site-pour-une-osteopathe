@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { GraduationCap, Award, Calendar, ArrowRight, Eye } from "lucide-react"
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
+import Image from "next/image"
 import Link from "next/link"
 import Navigation from "@/components/navigation"
 import Footer from "@/components/footer"
@@ -19,6 +20,7 @@ export default function DiplomesFormationsPage() {
       year: "2008",
       date: "6 septembre 2008",
       type: "Diplôme principal",
+      image: "/diplome-osteopathe.webp",
       description:
         "Formation complète de 5 ans en ostéopathie, agréée par le Ministère de la Santé, de la Jeunesse et des Sports. Enseignement supérieur privé reconnu.",
       color: "from-sage-500 to-sage-500",
@@ -30,6 +32,7 @@ export default function DiplomesFormationsPage() {
       year: "2013",
       date: "17 avril 2013",
       type: "Spécialisation",
+      image: "/certificat-perinatal-pediatrique.webp",
       description:
         "Formation spécialisée de 132 heures sur l'abord clinique du crâne en ostéopathie périnatale et pédiatrique.",
       color: "from-clay-500 to-clay-500",
@@ -41,6 +44,7 @@ export default function DiplomesFormationsPage() {
       year: "2016",
       date: "19 novembre 2016",
       type: "Certification",
+      image: "/certification-k-taping.webp",
       description:
         "Certification officielle de Thérapeute de K-Taping® délivrée par l'Académie Internationale K-Taping.",
       color: "from-sage-500 to-sage-500",
@@ -52,6 +56,7 @@ export default function DiplomesFormationsPage() {
       year: "2016",
       date: "8, 9 et 10 avril 2016",
       type: "Formation spécialisée",
+      image: "/formation-posturologie.webp",
       description:
         "Formation sur la méthode de prise en charge des déséquilibres posturaux dirigée par le Dr Gérard Vallier.",
       color: "from-sage-500 to-violet-500",
@@ -63,6 +68,7 @@ export default function DiplomesFormationsPage() {
       year: "2015",
       date: "6 et 7 mars 2015",
       type: "Formation spécialisée",
+      image: "/formation-posturologie-enfant.webp",
       description: "Formation spécialisée sur la prise en charge du déficit postural de l'enfant et de l'adolescent.",
       color: "from-clay-500 to-red-500",
       details: "Prise en charge du déficit postural de l'enfant et de l'adolescent",
@@ -149,13 +155,27 @@ export default function DiplomesFormationsPage() {
                                     Voir la fiche
                                   </Button>
                                 </DialogTrigger>
-                                <DialogContent>
+                                <DialogContent className="max-h-[90dvh] w-[calc(100%-2rem)] overflow-y-auto rounded-lg sm:max-w-2xl">
                                   <DialogHeader>
                                     <DialogTitle>{formation.title}</DialogTitle>
                                     <DialogDescription>{formation.institution} · {formation.date}</DialogDescription>
                                   </DialogHeader>
                                   <p className="text-sm leading-relaxed text-foreground">{formation.description}</p>
                                   <p className="text-sm text-muted-foreground">{formation.details}</p>
+                                  <figure>
+                                    <div className="relative h-[min(48dvh,26rem)] overflow-hidden rounded-md bg-muted">
+                                      <Image
+                                        src={formation.image}
+                                        alt={`Aperçu flouté : ${formation.title}`}
+                                        fill
+                                        sizes="(max-width: 640px) 90vw, 40rem"
+                                        className="object-contain"
+                                      />
+                                    </div>
+                                    <figcaption className="mt-2 text-sm text-muted-foreground">
+                                      Document flouté pour la version publique.
+                                    </figcaption>
+                                  </figure>
                                 </DialogContent>
                               </Dialog>
                             </div>
